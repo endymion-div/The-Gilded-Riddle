@@ -22,7 +22,7 @@ Your objective isn't simply to **find the murderer**.
 
 A violent storm surrounds Ashcroft Manor.
 
-Inside the mansion, wealthy industrialist **Sir Reginald Ashcroft** has been discovered dead inside his locked study.
+Inside the mansion, wealthy industrialist ***Sir Reginald Ashcroft*** has been discovered dead inside his locked study.
 
 The room appears impossible to access.
 
