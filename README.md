@@ -2,7 +2,7 @@
 
 ### *Observe everything. Assume nothing. Prove the impossible...*
 
-**The Gilded Riddle** is a cinematic Victorian detective mystery game built around **observation, interrogation, evidence analysis, timeline reconstruction, and logical deduction**.
+**The Gilded Riddle** is a cinematic Victorian detective mystery game built around **observation, interrogation, evidence analysis, timeline reconstruction and logical deduction**.
 
 Set inside the storm-lashed **Ashcroft Manor**, players take on the role of a consulting detective investigating a seemingly impossible locked-room murder.
 
