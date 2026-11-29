@@ -144,7 +144,7 @@ The order in which you investigate can therefore affect the information you unco
 
 # 🧠 The Mind Palace
 
-The **Mind Palace** is the central deduction system of *The Gilded Riddle*.
+The **Mind Palace** is the central deduction system of **The Gilded Riddle**.
 
 Players can organize and connect:
 
