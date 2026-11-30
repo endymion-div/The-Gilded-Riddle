@@ -6,6 +6,8 @@
 
 
 
+
+
 Set inside the storm-lashed **Ashcroft Manor**, players take on the role of a consulting detective investigating a seemingly impossible locked-room murder.
 
 There is no single obvious clue.
