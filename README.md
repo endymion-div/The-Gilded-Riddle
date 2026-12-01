@@ -333,7 +333,7 @@ Players must determine whether a clue:
 - Is irrelevant
 - Is deliberately misleading
 
-This prevents the investigation from becoming a simple **"pick the suspicious person"** game.
+This prevents the investigation from becoming a simple ***"pick the suspicious person"*** game.
 
 ---
 
